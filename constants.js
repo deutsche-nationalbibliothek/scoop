@@ -63,7 +63,7 @@ export const TEMPLATES_PATH = join(ASSETS_PATH, 'templates', sep)
 /**
  * Path to the temporary folder.
  */
-export const TMP_PATH = join(BASE_PATH, 'tmp', sep)
+export const TMP_PATH = process.env.TMPDIR || process.env.TMP || join(BASE_PATH, 'tmp', sep)
 
 /**
  * Location of the testing fixtures folder.
